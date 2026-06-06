@@ -1,0 +1,186 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff5f5; /* Un rosa/crema muy suave */
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Secciones de Contenido */
+section {
+    background: white;
+    margin: 30px 0;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #ff5e7e;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.carta p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* Lista de Cualidades */
+.cualidades ul {
+    list-style-type: none;
+}
+
+.cualidades li {
+    background: #fff0f2;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #ff758c;
+    font-size: 1.05rem;
+}
+
+/* Estilos del Carrusel de Imágenes */
+.carrusel-contenedor {
+    text-align: center;
+}
+
+.carrusel {
+    max-width: 100%;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover; /* Ajusta la foto para que no se deforme */
+    vertical-align: middle;
+}
+
+/* Texto encima de las fotos */
+.texto-foto {
+    color: #ffffff;
+    font-size: 1.1rem;
+    padding: 12px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Botones de atrás y adelante */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.prev { left: 0; border-radius: 0 5px 5px 0; }
+.next { right: 0; border-radius: 5px 0 0 5px; }
+
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Animación de transición suave */
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: .4} 
+    to {opacity: 1}
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 0.9rem;
+}
+/* Contenedor de la imagen (como una tarjetita de regalo) */
+.tarjeta-foto {
+    background-color: #ffffff; /* Fondo blanco para que contraste */
+    padding: 15px;
+    border-radius: 25px; /* Bordes muy redondeados y suaves */
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.4); /* Sombra rosita suave */
+    max-width: 450px;
+    margin: 30px auto; /* Centra la tarjeta en la página */
+    text-align: center;
+    border: 2px solid #ffe4e1; /* Borde rosa pastel muy tierno */
+    transition: transform 0.3s ease; /* Efecto suave al pasar el mouse */
+}
+
+/* Efecto para que se mueva un poquito cuando pases el mouse por encima */
+.tarjeta-foto:hover {
+    transform: scale(1.03); 
+}
+
+/* Estilo específico para la foto */
+.imagen-bonita {
+    width: 100%;
+    height: auto;
+    border-radius: 18px; /* Bordes redondeados para la foto también */
+    object-fit: cover;
+    border: 1px solid rgba(255, 105, 180, 0.2); /* Brillo rosa sutil */
+}
+
+/* Texto que va debajo de la foto */
+.pie-foto {
+    margin-top: 12px;
+    font-size: 1.1rem;
+    color: #ff69b4; /* Letras color rosa brillante */
+    font-weight: 600;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
